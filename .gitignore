@@ -10,3 +10,6 @@ config.json
 # 临时文件
 *.tmp
 *.bak
+
+# 发布打包产物
+dist/
